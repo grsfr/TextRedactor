@@ -1,0 +1,11 @@
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\bin\Debug\TextRedactor.exe.config
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\bin\Debug\TextRedactor.exe
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\bin\Debug\TextRedactor.pdb
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.csproj.AssemblyReference.cache
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.Properties.Resources.resources
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.csproj.GenerateResource.cache
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.csproj.CoreCompileInputs.cache
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextReda.7A55A0CC.Up2Date
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.exe
+D:\Projects\TextRedactor\TextRedactor\TextRedactor\obj\Debug\TextRedactor.pdb
